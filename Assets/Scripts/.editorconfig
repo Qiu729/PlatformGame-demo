@@ -1,0 +1,22 @@
+# EditorConfig is awesome: https://EditorConfig.org
+
+# 顶层配置文件
+root = true
+
+# 所有文件的通用设置
+[*]
+# 设置文件编码为UTF-8，解决中文乱码问题
+charset = utf-8
+# 设置换行符为LF（Unix风格）
+end_of_line = lf
+# 文件末尾插入空行
+insert_final_newline = true
+# 删除行尾空格
+trim_trailing_whitespace = true
+
+# C#文件的特定设置
+[*.cs]
+# 使用空格进行缩进
+indent_style = space
+# 缩进大小为4个空格
+indent_size = 4 

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bd22614914379f498a8f5ec66b43973, type: 3}
+  m_Name: sword+2
+  m_EditorClassIdentifier: 
+  itemName: "\u5927\u5251+2"
+  itemImage: {fileID: 7792595702838130682, guid: 0220682c221dfc74196aaca436c0af4d, type: 3}
+  itemNum: 0
+  itemInfo: 
+  itemType: 1
+  price: 0
+  equipmentSubType: 0
+  attackBonus: 7
+  defenseBonus: 0
+  healthBonus: 0

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Spike
+  - PlayerDodge
+  - TargetBlock
+  - PlayerHealthBar
+  - PopText
+  - DialogueManger
+  - Audios
+  - PlayerStartPoint
+  - Environment
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - bullet
+  - background
+  - Enemy
+  - Player
+  - Attack
+  - PlayerDodge
+  - Arrow
+  - NPC
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: background
+    uniqueID: 611442003
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Billboard
+    uniqueID: 3693598355
+    locked: 0
+  - name: Player
+    uniqueID: 3473794381
+    locked: 0
+  - name: Enemy
+    uniqueID: 1305172377
+    locked: 0
+  - name: popText
+    uniqueID: 2767558985
+    locked: 0
